@@ -1,0 +1,153 @@
+
+import { StyleSheet } from 'react-native';
+
+const BLUE = '#1769AA';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F7F9FC',
+  },
+  header: {
+    paddingHorizontal: 22,
+    paddingTop: 22,
+    paddingBottom: 18,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  logo: {
+    fontSize: 29,
+    fontWeight: '800',
+    color: '#17324D',
+  },
+  logoBlue: {
+    color: BLUE,
+  },
+  slogan: {
+    fontSize: 12,
+    color: '#718096',
+    marginTop: 2,
+  },
+  notification: {
+    width: 44,
+    height: 44,
+    borderRadius: 14,
+    backgroundColor: '#EAF3FC',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  location: {
+    marginHorizontal: 20,
+    padding: 14,
+    borderRadius: 14,
+    backgroundColor: '#EAF3FC',
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+  },
+  locationLabel: {
+    fontSize: 9,
+    color: '#718096',
+    fontWeight: '700',
+  },
+  locationText: {
+    fontSize: 13,
+    color: '#17324D',
+    fontWeight: '600',
+    marginTop: 3,
+  },
+  welcome: {
+    fontSize: 23,
+    fontWeight: '800',
+    color: '#17324D',
+    marginHorizontal: 22,
+    marginTop: 27,
+    marginBottom: 16,
+  },
+  search: {
+    marginHorizontal: 20,
+    height: 54,
+    borderRadius: 14,
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#E5EAF0',
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 15,
+  },
+  searchInput: {
+    flex: 1,
+    marginLeft: 10,
+    fontSize: 14,
+    color: '#17324D',
+  },
+  sectionHeader: {
+    marginHorizontal: 22,
+    marginTop: 29,
+    marginBottom: 16,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: '800',
+    color: '#17324D',
+  },
+  seeAll: {
+    fontSize: 12,
+    color: BLUE,
+    fontWeight: '700',
+  },
+  categories: {
+    paddingHorizontal: 17,
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+  },
+  category: {
+    width: '24%',
+    alignItems: 'center',
+    marginBottom: 19,
+  },
+  categoryIcon: {
+    width: 61,
+    height: 61,
+    borderRadius: 18,
+    backgroundColor: '#EAF3FC',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  categoryName: {
+    fontSize: 10,
+    color: '#425466',
+    fontWeight: '600',
+    textAlign: 'center',
+    marginTop: 8,
+  },
+  emptyState: {
+    marginHorizontal: 20,
+    marginBottom: 30,
+    padding: 24,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#E9EEF3',
+  },
+  emptyTitle: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: '#17324D',
+    textAlign: 'center',
+    marginTop: 12,
+  },
+  emptyText: {
+    fontSize: 12,
+    color: '#718096',
+    textAlign: 'center',
+    lineHeight: 19,
+    marginTop: 7,
+  },
+});
